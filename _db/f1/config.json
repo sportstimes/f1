@@ -2,8 +2,8 @@
   "siteKey": "f1",
   "url": "f1calendar.com",
   "calendarCDN": "files-f1.motorsportcalendars.com",
-  "calendarOutputYear": 2026,
-  "availableYears": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
+  "calendarOutputYear": 2027,
+  "availableYears": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027],
   "sessions": [
     "fp1",
     "fp2",
