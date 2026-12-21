@@ -69,13 +69,11 @@
       "slug": "sanya-eprix",
       "localeKey": "sanya-eprix",
       "sessions": {
-        "practice1": "2027-04-02T08:30:00Z",
-        "practice2": "2027-04-03T00:30:00Z",
-        "qualifying": "2027-04-03T02:40:00Z",
-        "race": "2027-04-03T07:05:00Z"
-      },
-      "tbc": true,
-      "note": "At today's date, December 2026, the sanya ePrix event scheduled is not yet confirmed. The date and time are subject to change based on the official Formula E calendar release."
+        "practice1": "2027-04-02T16:15:00Z",
+        "practice2": "2027-04-03T08:30:00Z",
+        "qualifying": "2027-04-03T11:00:00Z",
+        "race": "2027-04-03T16:00:00Z"
+      }
     },
     {
       "name": "Jeddah ePrix Unleashed",
