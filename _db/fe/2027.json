@@ -1,0 +1,308 @@
+{
+  "races": [
+    {
+      "name": "Mexico City ePrix",
+      "location": "Mexico City",
+      "latitude": 19.4061,
+      "longitude": -99.0925,
+      "round": 1,
+      "slug": "mexico-city-eprix",
+      "localeKey": "mexico-city-eprix",
+      "sessions": {
+        "practice1": "2027-01-15T16:15:00.00Z",
+        "practice2": "2027-01-16T07:30:00Z",
+        "qualifying": "2027-01-16T10:30:00Z",
+        "race": "2027-01-16T15:05:00Z"
+      }
+    },
+    {
+      "name": "Austin ePrix",
+      "location": "Austin",
+      "latitude": 30.1327,
+      "longitude": -97.6411,
+      "round": 2,
+      "slug": "austin-eprix",
+      "localeKey": "austin-eprix",
+      "sessions": {
+        "practice1": "2027-02-05T16:15:00.00Z",
+        "practice2": "2027-02-06T07:30:00Z",
+        "qualifying": "2027-02-06T10:00:00Z",
+        "race": "2027-02-06T15:00:00Z"
+      }
+    },
+    {
+      "name": "Miami ePrix",
+      "location": "Miami",
+      "latitude": 25.9580,
+      "longitude": -80.2388,
+      "round": 3,
+      "slug": "miami-eprix",
+      "localeKey": "miami-eprix",
+      "sessions": {
+        "practice1": "2027-02-19T16:15:00.00Z",
+        "practice2": "2027-02-20T08:15:00Z",
+        "qualifying": "2027-02-20T10:00:00Z",
+        "race": "2027-02-20T15:00:00Z"
+      }
+    },
+    {
+      "name": "Sao Paulo ePrix",
+      "location": "Sao Paulo",
+      "latitude": -23.5164,
+      "longitude": -46.6472,
+      "round": 4,
+      "slug": "sao-paulo-eprix",
+      "localeKey": "sao-paulo-eprix",
+      "sessions": {
+        "practice1": "2027-03-12T16:15:00.00Z",
+        "practice2": "2027-03-13T07:30:00Z",
+        "qualifying": "2027-03-13T10:00:00Z",
+        "race": "2027-03-13T15:00:00Z"
+      }
+    },
+    {
+      "name": "Sanya ePrix",
+      "location": "Sanya",
+      "latitude": 18.355,
+      "longitude": 109.7369,
+      "round": 5,
+      "slug": "sanya-eprix",
+      "localeKey": "sanya-eprix",
+      "sessions": {
+        "practice1": "2027-04-02T16:15:00Z",
+        "practice2": "2027-04-03T08:30:00Z",
+        "qualifying": "2027-04-03T11:00:00Z",
+        "race": "2027-04-03T16:00:00Z"
+      }
+    },
+    {
+      "name": "Jeddah ePrix Unleashed",
+      "location": "Jeddah",
+      "latitude": 21.6319,
+      "longitude": 39.1044,
+      "round": 6,
+      "slug": "jeddah-eprix-unleashed",
+      "localeKey": "jeddah-eprix-unleashed",
+      "sessions": {
+        "practice1": "2027-04-16T12:30:00Z",
+        "qualifying": "2027-04-16T15:00:00Z",
+        "unleashed": "2027-04-16T20:00:00Z"
+      }
+    },
+    {
+      "name": "Jeddah ePrix",
+      "location": "Jeddah",
+      "latitude": 21.6319,
+      "longitude": 39.1044,
+      "round": 7,
+      "slug": "jeddah-eprix",
+      "localeKey": "jeddah-eprix",
+      "sessions": {
+        "practice2":"2027-04-17T07:30:00Z",
+        "qualifying": "2027-04-17T10:00:00Z",
+        "race": "2027-04-17T15:00:00Z"
+      }
+    },
+    {
+      "name": "Monaco ePrix Unleashed",
+      "location": "Monaco",
+      "latitude": 43.7347,
+      "longitude": 7.4205,
+      "round": 8,
+      "slug": "monaco-eprix-unleashed",
+      "localeKey": "monaco-eprix-unleashed",
+      "sessions": {
+        "practice1": "2027-05-01T07:30:00Z",
+        "qualifying": "2027-05-01T10:00:00Z",
+        "unleashed": "2027-05-01T15:00:00Z"
+      } 
+    },
+    {
+      "name": "Monaco ePrix",
+      "location": "Monaco",
+      "latitude": 43.7347,
+      "longitude": 7.4205,
+      "round": 9,
+      "slug": "monaco-eprix",
+      "localeKey": "monaco-eprix",
+      "sessions": {
+        "practice2":"2027-05-02T07:30:00Z",
+        "qualifying": "2027-05-02T10:00:00Z",
+        "race": "2027-05-02T15:00:00Z"
+      }
+    },
+    {
+      "name": "Berlin ePrix Unleashed",
+      "location": "Berlin",
+      "latitude": 52.4736,
+      "longitude": 13.4016,
+      "round": 10,
+      "slug": "berlin-eprix-unleashed",
+      "localeKey": "berlin-eprix-unleashed",
+      "sessions": {
+        "practice1":"2027-05-08T07:30:00Z",
+        "qualifying": "2027-05-08T10:00:00Z",
+        "unleashed": "2027-05-08T15:00:00Z"
+      }
+    },
+    {
+      "name": "Berlin ePrix",
+      "location": "Berlin",
+      "latitude": 52.4736,
+      "longitude": 13.4016,
+      "round": 11,
+      "slug": "berlin-eprix",
+      "localeKey": "berlin-eprix",
+      "sessions": {
+        "practice2":"2027-05-09T07:30:00Z",
+        "qualifying": "2027-05-09T10:00:00Z",
+        "race": "2027-05-09T15:00:00Z"
+      }
+    },
+    {
+      "name": "British ePrix Unleashed",
+      "location": "Brands Hatch",
+      "latitude": 51.3566,
+      "longitude": 0.2625,
+      "round": 12,
+      "slug": "british-eprix-unleashed",
+      "localeKey": "british-eprix-unleashed",
+      "sessions": {
+        "practice1":"2027-05-29T07:30:00Z",
+        "qualifying": "2027-05-29T10:00:00Z",
+        "unleashed": "2027-05-29T15:00:00Z"
+      },
+      "tbc": true,
+      "note": "At today's date, December 2026, the British ePrix event schedules are not yet confirmed. The time is subject to change based on the official Formula E calendar release."
+    },
+    {
+      "name": "British ePrix",
+      "location": "Brands Hatch",
+      "latitude": 51.3566,
+      "longitude": 0.2625,
+      "round": 13,
+      "slug": "british-eprix",
+      "localeKey": "british-eprix",
+      "sessions": {
+        "practice2":"2027-05-30T07:30:00Z",
+        "qualifying": "2027-05-30T10:00:00Z",
+        "race": "2027-05-30T15:00:00Z"
+      },
+      "tbc": true,
+      "note": "At today's date, December 2026, the British ePrix event schedules are not yet confirmed. The time is subject to change based on the official Formula E calendar release."
+
+    },
+    {
+      "name": "Netherlands ePrix Unleashed",
+      "location": "Zandvoort",
+      "latitude": 52.3888,
+      "longitude": 4.5408,
+      "round": 14,
+      "slug": "netherlands-eprix-unleashed",
+      "localeKey": "netherlands-eprix-unleashed",
+      "sessions": {
+        "practice1":"2027-06-18T11:30:00Z",
+        "qualifying": "2027-06-18T14:00:00Z",
+        "unleashed": "2027-06-18T19:00:00Z"
+      }
+    },
+    {
+      "name": "Netherlands ePrix",
+      "location": "Zandvoort",
+      "latitude": 52.3888,
+      "longitude": 4.5408,
+      "round": 15,
+      "slug": "netherlands-eprix",
+      "localeKey": "netherlands-eprix",
+      "sessions": {
+        "practice2":"2027-06-19T09:30:00Z",
+        "qualifying": "2027-06-19T12:00:00Z",
+        "race": "2027-06-19T17:00:00Z"
+      }
+    },
+    {
+      "name": "Madrid ePrix Unleashed",
+      "location": "Madrid",
+      "latitude": 40.6172,
+      "longitude": -3.5855,
+      "round": 16,
+      "slug": "madrid-eprix-unleashed",
+      "localeKey": "madrid-eprix-unleashed",
+      "sessions": {
+        "practice1":"2027-06-26T09:30:00Z",
+        "qualifying": "2027-06-26T12:00:00Z",
+        "unleashed": "2027-06-26T17:00:00Z"
+      } 
+    },
+    {
+      "name": "Madrid ePrix",
+      "location": "Madrid",
+      "latitude": 40.6172,
+      "longitude": -3.5855,
+      "round": 17,
+      "slug": "madrid-eprix",
+      "localeKey": "madrid-eprix",
+      "sessions": {
+        "practice2":"2027-06-27T09:30:00Z",
+        "qualifying": "2027-06-27T12:00:00Z",
+        "race": "2027-06-27T17:00:00Z"
+      }
+    },
+    {
+      "name": "Shanghai ePrix Unleashed",
+      "location": "Shanghai",
+      "latitude": 31.3388,
+      "longitude": 121.2197,
+      "round": 18,
+      "slug": "shanghai-eprix-unleashed",
+      "localeKey": "shanghai-eprix-unleashed",
+      "sessions": {
+        "practice1":"2027-07-10T07:30:00Z",
+        "qualifying": "2027-07-10T10:00:00Z",
+        "unleashed": "2027-07-10T15:00:00Z"
+      }
+    },
+    {
+      "name": "Shanghai ePrix",
+      "location": "Shanghai",
+      "latitude": 31.3388,
+      "longitude": 121.2197,
+      "round": 19,
+      "slug": "shanghai-eprix",
+      "localeKey": "shanghai-eprix",
+      "sessions": {
+        "practice2":"2027-07-11T07:30:00Z",
+        "qualifying": "2027-07-11T10:00:00Z",
+        "race": "2027-07-11T15:00:00Z"
+      }
+    },
+    {
+      "name": "Tokyo ePrix Unleashed",
+      "location": "Tokyo",
+      "latitude": 35.6333,
+      "longitude": 139.8005,
+      "round": 20,
+      "slug": "tokyo-eprix-unleashed",
+      "localeKey": "tokyo-eprix-unleashed",
+      "sessions": {
+        "practice1":"2027-07-24T11:30:00Z",
+        "qualifying": "2027-07-24T14:00:00Z",
+        "unleashed": "2027-07-24T19:00:00Z"
+      }
+    },
+    {
+      "name": "Tokyo ePrix",
+      "location": "Tokyo",
+      "latitude": 35.6333,
+      "longitude": 139.8005,
+      "round": 21,
+      "slug": "tokyo-eprix",
+      "localeKey": "tokyo-eprix",
+      "sessions": {
+        "practice2":"2027-07-25T11:30:00Z",
+        "qualifying": "2027-07-25T14:00:00Z",
+        "race": "2027-07-25T19:00:00Z"
+      }
+    }
+  ]
+}
