@@ -57,7 +57,17 @@ const Race = ({
       ? t(`races.${item.localeKey}`)
       : item.name;
 
-  const hasMultipleFeaturedEvents = config.featuredSessions.length !== 1;
+  const featuredSessionKeys: Array<
+    keyof NonNullable<RaceModel['sessions']>
+  > = config.featuredSessions;
+  const eventFeaturedSessions = featuredSessionKeys.filter(
+    (session) => item.sessions?.[session],
+  );
+  const hasMultipleFeaturedEvents = eventFeaturedSessions.length !== 1;
+  const featuredSessionKey = eventFeaturedSessions[0];
+  const featuredSessionDate = featuredSessionKey
+    ? item.sessions?.[featuredSessionKey]
+    : undefined;
 
   var firstEventSessionKey = Object.keys(item.sessions)[0];
   var lastEventSessionKey = Object.keys(item.sessions)[
@@ -114,9 +124,8 @@ const Race = ({
             >
               <span className={titleRowTextClasses(race)}>
                 {collapsed &&
-                  item.sessions &&
-                  item.sessions[config.featuredSessions[0]] &&
-                  dayjs(item.sessions[config.featuredSessions[0]])
+                  featuredSessionDate &&
+                  dayjs(featuredSessionDate)
                     .tz(timezone)
                     .format('D MMM')}
               </span>
@@ -128,9 +137,8 @@ const Race = ({
               <div className="text-right md:text-left pr-2 md:pr-0">
                 <span className={titleRowTextClasses(race)}>
                   {collapsed &&
-                    item.sessions &&
-                    item.sessions[config.featuredSessions[0]] &&
-                    dayjs(item.sessions[config.featuredSessions[0]])
+                    featuredSessionDate &&
+                    dayjs(featuredSessionDate)
                       .tz(timezone)
                       .format(timeFormat == 12 ? 'h:mm A' : 'HH:mm')}
                 </span>
