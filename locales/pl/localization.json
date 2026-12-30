@@ -24,7 +24,7 @@
       "qualifying": "Kwalifikacje",
       "qualifying1": "Kwalifikacje 1",
       "qualifying2": "Kwalifikacje 2",
-      "sprintQualifying": "Sprint Qualifying",
+      "sprintQualifying": "Kwalifikacje sprintu",
       "sprint": "Sprint",
       "semifinal": "Półfinał",
       "warmup": "Rozgrzewka",
@@ -92,7 +92,7 @@
       "button": "Ustaw"
     },
     "contribute": "Wnieś wkład",
-    "yearSelector": "Year",
+    "yearSelector": "Rok",
     "languageSelector": "Wybierz język",
     "javascript": "Kalendarz F1 działa lepiej z włączoną obsługą Javascript.",
     "footer": {
